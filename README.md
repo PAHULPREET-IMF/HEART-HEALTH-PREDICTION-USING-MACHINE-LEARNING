@@ -1,18 +1,20 @@
 # HEART-HEALTH-PREDICTION-USING-MACHINE-LEARNING
 # HEART HEALTH PREDICTION USING MACHINE LEARNING
-3c-11(actually 5c-11 but studying this subject with 3c-11)
+
+3c-11 (actually 5c-11 but studying this subject with 3c-11)
+
 Pahulpreet Singh Reen
 102203007
+
 Heart Health Prediction Using Machine Learning
 Python
- 
-Machine Learning(UML501)
+
+Machine Learning (UML501)
 DR RAMAN GOYAL SIR
- 
 
 
 
- 1. INTRODUCTION
+1. INTRODUCTION
 
 Heart disease is one of the major health concerns worldwide. Early identification of possible heart disease can help in taking timely medical advice and preventive measures.
 
@@ -29,7 +31,7 @@ The main objectives of this project are:
 - To compare model performance using accuracy and cross-validation.
 - To identify a suitable machine learning model for heart disease prediction.
 
-3. DATASET DESCRIPTION
+ 3. DATASET DESCRIPTION
 
 The project uses the `heart.csv` dataset.
 
@@ -74,7 +76,7 @@ Recursive Feature Elimination (RFE) is also used for feature selection.
 
 The dataset is divided into training and testing sets using a 75:25 ratio.
 
-7. MODEL EVALUATION
+ 7. MODEL EVALUATION
 
 The models are evaluated using:
 
@@ -96,12 +98,12 @@ Based on the original project analysis, Logistic Regression is reported as a sui
 
 The project demonstrates how machine learning can be applied to healthcare-related data analysis and prediction.
 
-Important Note:This project is for educational purposes and is not intended to replace professional medical diagnosis.
+**Important Note:** This project is for educational purposes and is not intended to replace professional medical diagnosis.
 
-9. TECHNOLOGIES AND LIBRARIES USED
+ 9. TECHNOLOGIES AND LIBRARIES USED
 
 - Python
-- Jupyter Notebook
+- Google Colab
 - Pandas
 - NumPy
 - Matplotlib
@@ -112,21 +114,26 @@ Important Note:This project is for educational purposes and is not intended to r
 10. PROJECT FILES
 
 | File | Description |
-|---|---|
 | Heart Health.ipynb | Main Jupyter Notebook containing the implementation |
 | heart.csv | Dataset used for analysis and model training |
-| README.md | Project documentation |
+| README.md 
 
-11. HOW TO RUN THE PROJECT
+11. HOW TO RUN THE PROJECT (GOOGLE COLAB)
 
-1. Install Python and Jupyter Notebook.
-2. Install the required Python libraries.
-3. Extract the project ZIP file.
-4. Keep `Heart Health.ipynb` and `heart.csv` in the same folder.
-5. Open the notebook using Jupyter Notebook.
-6. Execute the notebook cells sequentially.
+1. Open [Google Colab](https://colab.research.google.com/).
+2. Sign in using your Google account.
+3. Click on File → Upload Notebook
+4. Select and upload the `Heart Health.ipynb` file.
+5. Once the notebook opens, upload the `heart.csv` dataset using the Files section on the left side of Google Colab.
+6. Make sure the dataset is uploaded successfully.
+7. If any required library is missing, install it using a code cell with the appropriate `pip install` command.
+8. Execute the notebook cells sequentially by clicking the Run button or selecting Runtime → Run all.
+9. Wait for all cells to execute successfully.
+10. View the generated visualizations, model results, accuracy scores and evaluation outputs.
+
+Note: Google Colab provides a cloud-based Python environment, so installing Python or Jupyter Notebook locally is not required.
 
 
 
-Submitted By: Pahulpreet Singh Reen
-Roll Number: 102203007
+Submitted By:Pahulpreet Singh Reen  
+Roll Number:102203007
